@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\window.obj",
+            "outputs": [
+                "x64\\Debug\\window.h_C3F27B9B5C7DB648.ifc.dt.module.json",
+                "x64\\Debug\\window.h_C3F27B9B5C7DB648.ifc.dt.d.json",
+                "x64\\Debug\\window.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "D:\\Outros\\Gamehacking\\source\\ESPExternalCS2\\ESPExternalCS2\\utils\\window.h",
+                    "source-path": "d:\\outros\\gamehacking\\source\\espexternalcs2\\espexternalcs2\\utils\\window.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
